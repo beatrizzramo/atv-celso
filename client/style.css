@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff8e1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2vw;
+}
+
+.princi {
+    background: rgba(255, 255, 255, 0.97);
+    padding: 4vw;
+    border-radius: 2vw;
+    box-shadow: 0 2vw 4vw rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(1vw);
+}
+
+.princi p {
+    text-align: center;
+    color: #5d4500;
+    margin-bottom: 3vw;
+    font-size: 3vw;
+    font-weight: 700;
+}
+
+.tabel {
+    margin-bottom: 2.5vw;
+}
+
+.tabel label {
+    display: block;
+    margin-bottom: 0.8vw;
+    color: #8d6e00;
+    font-weight: 600;
+    font-size: 1.5vw;
+    text-align: center;
+}
+
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+    width: 100%;
+    padding: 1.5vw;
+    border: 0.2vw solid #ffeb99;
+    border-radius: 1.2vw;
+    font-size: 1.6vw;
+    transition: all 0.3s ease;
+    background: rgba(255, 255, 255, 0.95);
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+input[type="date"]:focus {
+    outline: none;
+    border-color: #ffca28;
+    transform: translateY(-0.2vw);
+    box-shadow: 0 0.5vw 1.5vw rgba(255, 202, 40, 0.4);
+}
+
+.btn-cadastrar {
+    width: 100%;
+    padding: 1.8vw;
+    background: #ffb300;
+    color: white;
+    border: none;
+    border-radius: 1.2vw;
+    font-size: 1.8vw;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 0.1vw;
+}
+
+.btn-cadastrar:hover {
+    background: #ff9800;
+    transform: translateY(-0.3vw);
+    box-shadow: 0 1vw 2.5vw rgba(255, 193, 7, 0.4);
+}
+
+.btn-cadastrar:active {
+    transform: translateY(-0.1vw);
+    background: #ff8f00;
+}
+
+#mensagem {
+    margin-top: 2vw;
+    padding: 1.5vw;
+    border-radius: 1.2vw;
+    text-align: center;
+    font-weight: 600;
+    font-size: 1.6vw;
+    display: none;
+}
+
+.sucesso {
+    background-color: #fff9c4;
+    border: 0.2vw solid #fff176;
+    color: #827717;
+}
+
+.erro {
+    background-color: #ffe0b2;
+    border: 0.2vw solid #ffb74d;
+    color: #e65100;
+}
